@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "23 Dec 2026, 01:33 AM IST",
+  "lastUpdated": "23 Dec 2026, 03:28 AM IST",
   "announcementBanner": "🎯 120 Verified Active Exams & Direct Portals Live!",
   "items": [
     {
@@ -77,6 +77,25 @@
       "isManual": true,
       "id": "answer_key_jssc_teacher_pgttce_answer_key_resul_668bea",
       "govSearchUrl": "https://www.google.com/search?q=JSSC+Teacher+%2F+PGTTCE+Answer+Key+%26+Result+Portal+2026+%28site%3Agov.in+OR+site%3Anic.in+OR+site%3Aac.in%29"
+    },
+    {
+      "id": "admit_card_ibps_clerk_mains_2026_admit_card_out_ba6979",
+      "title": "IBPS Clerk Mains 2026 admit card out at ibps.in; exam on December 27",
+      "category": "ADMIT_CARD",
+      "state": "All India",
+      "boardBadge": "IBPS",
+      "targetUrl": "https://ibpsonline.ibps.in/",
+      "loginUrl": "https://ibpsonline.ibps.in/",
+      "notificationPdfUrl": "https://www.ibps.in/",
+      "officialWebsiteUrl": "https://www.ibps.in/",
+      "govSearchUrl": "https://www.google.com/search?q=IBPS+Clerk+Mains+2026+admit+card+out+at+ibps.in%3B+exam+on+December+27+%28site%3Agov.in+OR+site%3Anic.in+OR+site%3Aac.in%29",
+      "lastDate": "Out Now",
+      "expiryDate": "2027-01-07",
+      "totalPosts": "",
+      "shortSummary": "Direct Official Portal (IBPS)",
+      "isDirectPortalMatch": true,
+      "isPinnedTop": false,
+      "isManual": false
     },
     {
       "id": "new_form_crpf_paramedical_staff_online_form_2_78e3d6",
@@ -2259,25 +2278,6 @@
       "expiryDate": "2027-01-06",
       "totalPosts": "",
       "shortSummary": "Direct Official Portal (RAILWAY RRB)",
-      "isDirectPortalMatch": true,
-      "isPinnedTop": false,
-      "isManual": false
-    },
-    {
-      "id": "answer_key_cat_2026_provisional_answer_key_out__043688",
-      "title": "CAT 2026: Provisional answer key out at iimcat.ac.in, steps to download",
-      "category": "ANSWER_KEY",
-      "state": "All India",
-      "boardBadge": "GOV PORTAL",
-      "targetUrl": "https://iimcat.ac.in/",
-      "loginUrl": "https://iimcat.ac.in/",
-      "notificationPdfUrl": "https://iimcat.ac.in/",
-      "officialWebsiteUrl": "https://iimcat.ac.in/",
-      "govSearchUrl": "https://www.google.com/search?q=CAT+2026%3A+Provisional+answer+key+out+at+iimcat.ac.in%2C+steps+to+download+%28site%3Agov.in+OR+site%3Anic.in+OR+site%3Aac.in%29",
-      "lastDate": "Out Now",
-      "expiryDate": "2027-01-01",
-      "totalPosts": "",
-      "shortSummary": "Direct Official Portal (GOV PORTAL)",
       "isDirectPortalMatch": true,
       "isPinnedTop": false,
       "isManual": false
