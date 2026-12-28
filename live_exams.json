@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "29 Dec 2026, 01:37 AM IST",
+  "lastUpdated": "29 Dec 2026, 05:02 AM IST",
   "announcementBanner": "🎯 120 Verified Active Exams & Direct Portals Live!",
   "items": [
     {
@@ -77,6 +77,25 @@
       "isManual": true,
       "id": "answer_key_jssc_teacher_pgttce_answer_key_resul_668bea",
       "govSearchUrl": "https://www.google.com/search?q=JSSC+Teacher+%2F+PGTTCE+Answer+Key+%26+Result+Portal+2026+%28site%3Agov.in+OR+site%3Anic.in+OR+site%3Aac.in%29"
+    },
+    {
+      "id": "answer_key_upessc_tgt_answer_key_2026_out_77888e",
+      "title": "UPESSC TGT Answer Key 2026 (OUT)",
+      "category": "ANSWER_KEY",
+      "state": "Uttar Pradesh",
+      "boardBadge": "UPESSC",
+      "targetUrl": "https://apply.upessc.org/login",
+      "loginUrl": "https://apply.upessc.org/login",
+      "notificationPdfUrl": "https://upessc.up.gov.in/",
+      "officialWebsiteUrl": "https://upessc.up.gov.in/",
+      "govSearchUrl": "https://www.google.com/search?q=UPESSC+TGT+Answer+Key+2026+%28site%3Agov.in+OR+site%3Anic.in+OR+site%3Aac.in%29",
+      "lastDate": "Out Now",
+      "expiryDate": "2027-01-08",
+      "totalPosts": "",
+      "shortSummary": "Direct Official Portal (UPESSC)",
+      "isDirectPortalMatch": true,
+      "isPinnedTop": false,
+      "isManual": false
     },
     {
       "id": "answer_key_ssc_combined_hindi_translators_jht_f_58ad99",
@@ -2259,25 +2278,6 @@
       "expiryDate": "2027-01-07",
       "totalPosts": "",
       "shortSummary": "Direct Official Portal (RAILWAY RRB)",
-      "isDirectPortalMatch": true,
-      "isPinnedTop": false,
-      "isManual": false
-    },
-    {
-      "id": "admit_card_railway_rrb_ntpc_10_2_under_graduate_28c7d0",
-      "title": "Railway RRB NTPC 10+2 Under Graduate Exam City Details 2026",
-      "category": "ADMIT_CARD",
-      "state": "All India",
-      "boardBadge": "RAILWAY RRB",
-      "targetUrl": "https://rrb.digialm.com/EForms/configuredHtml/33244/103752/mU0yirEpuSEcHMuZRp/login.html",
-      "loginUrl": "https://www.rrbapply.gov.in/#/auth/landing",
-      "notificationPdfUrl": "https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,7,1281",
-      "officialWebsiteUrl": "https://www.rrbapply.gov.in/#/auth/landing",
-      "govSearchUrl": "https://www.google.com/search?q=Railway+RRB+NTPC+10%2B2+Under+Graduate+Exam+City+Details+2026+%28site%3Agov.in+OR+site%3Anic.in+OR+site%3Aac.in%29",
-      "lastDate": "Download Now",
-      "expiryDate": "2027-01-15",
-      "totalPosts": "1,688 Posts",
-      "shortSummary": "Age Relaxation Extra as per RRB Non Technical Popular C · Minimum Age : 18 Years",
       "isDirectPortalMatch": true,
       "isPinnedTop": false,
       "isManual": false
