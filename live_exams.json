@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "29 Dec 2026, 05:02 AM IST",
+  "lastUpdated": "29 Dec 2026, 06:36 AM IST",
   "announcementBanner": "🎯 120 Verified Active Exams & Direct Portals Live!",
   "items": [
     {
@@ -77,6 +77,25 @@
       "isManual": true,
       "id": "answer_key_jssc_teacher_pgttce_answer_key_resul_668bea",
       "govSearchUrl": "https://www.google.com/search?q=JSSC+Teacher+%2F+PGTTCE+Answer+Key+%26+Result+Portal+2026+%28site%3Agov.in+OR+site%3Anic.in+OR+site%3Aac.in%29"
+    },
+    {
+      "id": "new_form_bpsc_aedo_apply_online_last_date_202_4ed2e0",
+      "title": "BPSC AEDO Apply Online Last Date 2026: Apply for 935 Vacancies by December 31",
+      "category": "NEW_FORM",
+      "state": "Bihar",
+      "boardBadge": "BPSC",
+      "targetUrl": "https://onlinebpsc.bihar.gov.in/",
+      "loginUrl": "https://onlinebpsc.bihar.gov.in/",
+      "notificationPdfUrl": "https://www.bpsc.bih.nic.in/",
+      "officialWebsiteUrl": "https://www.bpsc.bih.nic.in/",
+      "govSearchUrl": "https://www.google.com/search?q=BPSC+AEDO+Apply+Online+Last+Date+2026%3A+Apply+for+935+Vacancies+by+December+31+%28site%3Agov.in+OR+site%3Anic.in+OR+site%3Aac.in%29",
+      "lastDate": "Active Now",
+      "expiryDate": "2027-01-23",
+      "totalPosts": "935 Posts",
+      "shortSummary": "Direct Official Portal (BPSC)",
+      "isDirectPortalMatch": true,
+      "isPinnedTop": false,
+      "isManual": false
     },
     {
       "id": "answer_key_upessc_tgt_answer_key_2026_out_77888e",
@@ -2259,25 +2278,6 @@
       "expiryDate": "2027-01-07",
       "totalPosts": "",
       "shortSummary": "Direct Official Portal (UPSSSC)",
-      "isDirectPortalMatch": true,
-      "isPinnedTop": false,
-      "isManual": false
-    },
-    {
-      "id": "answer_key_rrb_nursing_superintendent_answer_ke_5c431e",
-      "title": "RRB Nursing Superintendent Answer Key 2026 OUT",
-      "category": "ANSWER_KEY",
-      "state": "All India",
-      "boardBadge": "RAILWAY RRB",
-      "targetUrl": "https://www.rrbapply.gov.in/#/auth/landing",
-      "loginUrl": "https://www.rrbapply.gov.in/#/auth/landing",
-      "notificationPdfUrl": "https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,7,1281",
-      "officialWebsiteUrl": "https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,7,1281",
-      "govSearchUrl": "https://www.google.com/search?q=RAILWAY+RRB+RRB+Nursing+Superintendent+Answer+Key+2026+OUT+%28site%3Agov.in+OR+site%3Anic.in+OR+site%3Aac.in%29",
-      "lastDate": "Out Now",
-      "expiryDate": "2027-01-07",
-      "totalPosts": "",
-      "shortSummary": "Direct Official Portal (RAILWAY RRB)",
       "isDirectPortalMatch": true,
       "isPinnedTop": false,
       "isManual": false
